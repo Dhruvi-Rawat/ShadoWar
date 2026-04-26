@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHADOWAR · Security Alert</title>
+  <link rel="stylesheet" href="static/css/styles.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@300;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body class="blocked-page">
+  <div class="cyber-overlay"></div>
+  <div class="bg-orb bg-orb--1"></div>
+  <div class="bg-orb bg-orb--2"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-noise"></div>
+
+  <main class="security-container">
+    <header class="security-header">
+      <div class="header-content">
+        <div class="topbar-line">
+          <span class="topbar-line__bar"></span>
+          <span>// THREAT INTERCEPTED</span>
+          <span class="topbar-line__bar"></span>
+        </div>
+        <div class="brand-shield">
+          <svg viewBox="0 0 64 64" width="42" height="42" fill="none" stroke="currentColor" stroke-width="2.6"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M32 4 L56 14 V32 C56 46 44 56 32 60 C20 56 8 46 8 32 V14 Z"></path>
+            <path d="M32 22 V36"></path>
+            <circle cx="32" cy="44" r="1.5" fill="currentColor"></circle>
+          </svg>
+        </div>
+        <h1 class="product-title">SHADOWAR</h1>
+        <p class="product-tagline">Advanced Threat Protection System</p>
+      </div>
+    </header>
+
+    <section class="alert-card">
+      <div class="severity-indicator" id="warning-indicator">
+        <div class="glow-pulse"></div>
+        <div class="severity-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"></path>
+            <line x1="12" y1="9" x2="12" y2="13"></line>
+            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+          </svg>
+        </div>
+      </div>
+      <div class="alert-meta">
+        <span class="alert-meta__chip">CODE · 4XX</span>
+        <span class="alert-meta__chip alert-meta__chip--danger"><span class="alert-meta__dot"></span> ACTIVE
+          THREAT</span>
+      </div>
+      <h2 id="warning-title" class="alert-title"></h2>
+      <p id="warning-message" class="alert-description"></p>
+    </section>
+
+    <div class="action-grid">
+      <button id="go-back-button" class="action-button">
+        <span class="button-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </span>
+        <span class="button-text">Safe Return</span>
+      </button>
+      <button id="close-tab-button" class="action-button danger">
+        <span class="button-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </span>
+        <span class="button-text">Terminate Session</span>
+      </button>
+      <button id="report-phish-button" class="action-button warning">
+        <span class="button-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path>
+            <line x1="4" y1="22" x2="4" y2="15"></line>
+          </svg>
+        </span>
+        <span class="button-text">Report Threat</span>
+      </button>
+      <button id="continue-button" class="action-button continue">
+        <span class="button-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </span>
+        <span class="button-text">Continue Browsing</span>
+      </button>
+    </div>
+
+    <footer class="security-footer">
+      <span class="security-footer__line"></span>
+      <p>&copy; 2026 SHADOWAR SYSTEMS · ENCRYPTED CHANNEL</p>
+    </footer>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="static/js/blocked.js"></script>
+</body>
+
+</html>
