@@ -1,0 +1,5 @@
+shadowvenv/
+__pycache__/
+*.pyc
+.DS_Store
+telemetry.db
